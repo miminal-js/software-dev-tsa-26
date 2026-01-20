@@ -37,6 +37,7 @@ function Cam() {
          <div class="links">
            <a href="/home">Home</a>
            <a class="active" href="/cam">Start Hearing</a>
+           <a href="https://github.com/miminal-js/software-dev-tsa-26" target="_blank" >Source Code</a>
          </div>
        </nav>
       <div class="video" >
