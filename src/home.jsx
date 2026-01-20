@@ -14,6 +14,7 @@ function Home() {
      <div class="links">
        <a class="active" href="/home">Home</a>
        <a href="/cam">Start Hearing</a>
+       <a href="https://github.com/miminal-js/software-dev-tsa-26" target="_blank" >Source Code</a>
      </div>
    </nav>
 
